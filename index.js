@@ -275,3 +275,4 @@ async function mostrarMenu() {
 
 // Aqui inicia o menu
 mostrarMenu();
+console.log("iai");
